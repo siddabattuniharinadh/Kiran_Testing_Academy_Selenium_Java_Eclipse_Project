@@ -1,17 +1,22 @@
 package com.selenium.pack5;
 
-import org.openqa.selenium.WebDriver;
 
 public class Java1_Methods 
 {
-	public static WebDriver driver;
-	public static String Browser_name="chrome";
 	public static void main(String[] args) 
 	{
-		Java1_Methods.launchBrowser(driver,Browser_name);
+		Java1_Methods jm=new Java1_Methods();
+		System.out.println(jm.subtract(3, 6));
+		System.out.println(Java1_Methods.add(6, 9));
 	}
-	public static void launchBrowser(WebDriver dr,String browser)
+	public int subtract(int a,int b)
 	{
-		
+		int c=a-b;
+		return c;
+	}
+	public static int add(int x,int y)
+	{
+		int z=x+y;
+		return z;
 	}
 }
