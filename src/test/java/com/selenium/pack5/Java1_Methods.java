@@ -20,3 +20,8 @@ public class Java1_Methods
 		return z;
 	}
 }
+
+class Java2_Methods
+{
+	
+}
