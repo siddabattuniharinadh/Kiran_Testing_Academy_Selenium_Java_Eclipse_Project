@@ -8,6 +8,7 @@ public class Java1_Methods
 		Java1_Methods jm=new Java1_Methods();
 		System.out.println(jm.subtract(3, 6));
 		System.out.println(Java1_Methods.add(6, 9));
+		jm.Method1("Harinadh","Siddabattuni");
 	}
 	public int subtract(int a,int b)
 	{
@@ -18,6 +19,11 @@ public class Java1_Methods
 	{
 		int z=x+y;
 		return z;
+	}
+	public void Method1(String a,String b)
+	{
+		System.out.println(a);
+		System.out.println(b);
 	}
 }
 
