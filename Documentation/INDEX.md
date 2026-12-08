@@ -30,3 +30,4 @@ Use this index to navigate Selenium Java revision topics.
 | 24 | Best Practices | [24_Selenium_Best_Practices.md](24_Selenium_Best_Practices.md) | Reliable automation guidelines |
 | 25 | Real-Time Scenarios | [25_Real_Time_Automation_Scenarios.md](25_Real_Time_Automation_Scenarios.md) | Practical end-to-end examples |
 | 26 | Interview Questions | [26_Selenium_Interview_Questions.md](26_Selenium_Interview_Questions.md) | Quick interview revision |
+| 27 | Java OOPS | [27_Java_OOPS.md](27_Java_OOPS.md) | Beginner-friendly object-oriented programming guide with exercises |
