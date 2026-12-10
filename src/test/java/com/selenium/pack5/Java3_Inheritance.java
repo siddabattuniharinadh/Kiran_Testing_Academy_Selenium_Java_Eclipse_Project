@@ -6,7 +6,7 @@ public class Java3_Inheritance extends reusable
 		browser();
 		Java3_Inheritance ji=new Java3_Inheritance();
 		ji.launchUrl();
-		
+		ji.login();
 	}
 }
 class reusable
@@ -16,6 +16,10 @@ class reusable
 		
 	}
 	void launchUrl()
+	{
+		
+	}
+	void login()
 	{
 		
 	}
