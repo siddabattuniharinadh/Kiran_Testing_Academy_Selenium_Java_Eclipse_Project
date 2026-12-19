@@ -1,4 +1,4 @@
-package com.selenium.pack7Alerts;
+package com.selenium.pack7Alerts_Frame;
 
 import java.time.Duration;
 
