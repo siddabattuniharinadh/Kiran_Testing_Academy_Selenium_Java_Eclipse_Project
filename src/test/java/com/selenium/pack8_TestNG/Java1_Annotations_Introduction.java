@@ -23,9 +23,9 @@ public class Java1_Annotations_Introduction
 	@BeforeMethod
 	public void beforeMethod(Method method)
 	{
-		System.out.println("================================");
-	    System.out.println("Executing Test: " + method.getName());
-	    System.out.println("================================");
+		//System.out.println("================================");
+	    System.out.println("*****   Executing Test: " + method.getName() +"   *****");
+	    //System.out.println("================================");
 	}
 
 }
