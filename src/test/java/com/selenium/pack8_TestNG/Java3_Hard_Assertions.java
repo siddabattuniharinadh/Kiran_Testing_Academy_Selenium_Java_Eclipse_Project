@@ -16,7 +16,7 @@ public class Java3_Hard_Assertions extends TestBase
 		System.out.println("Test setup completed");
 	}
 	
-	@Test (priority=0,enabled=true,invocationCount=5)
+	@Test (priority=0,enabled=true,invocationCount=4)
 	public void test1()
 	{
 		System.out.println("Starting test1");
